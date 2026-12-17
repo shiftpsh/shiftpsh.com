@@ -36,7 +36,7 @@ const KO = {
     },
     maplestory: {
       title: "메이플스토리",
-      server: "오로라",
+      server: "크로아",
       class: "아크",
     },
     mobinogi: {
@@ -91,7 +91,7 @@ const EN = {
     },
     maplestory: {
       title: "MapleStory",
-      server: "Aurora",
+      server: "Croa",
       class: "Ark",
     },
     mobinogi: {

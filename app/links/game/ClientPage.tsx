@@ -41,7 +41,7 @@ const Page = ({ profile }: { profile: GameDynamicProfile }) => {
           bgRight={15}
           rating={
             <>
-              <IconSwords /> 108,071
+              <IconSwords /> 115,880
             </>
           }
           color="#211f1e"
@@ -58,7 +58,7 @@ const Page = ({ profile }: { profile: GameDynamicProfile }) => {
           bgWidth={280}
           bgTop={-80}
           bgRight={-50}
-          rating={`Lv.290 ${t.games.maplestory.class}`}
+          rating={`Lv.291 ${t.games.maplestory.class}`}
           color="#ff9d00"
         />
         <GameLinkItem
@@ -72,7 +72,7 @@ const Page = ({ profile }: { profile: GameDynamicProfile }) => {
           bgWidth={160}
           bgTop={0}
           bgRight={0}
-          rating="19.175"
+          rating="19.202"
           color="#ff9bb3"
           ratingBorder="linear-gradient(135deg,#f7fe12 20%,#00ffff 34%,#fe70d3 66%)"
         />

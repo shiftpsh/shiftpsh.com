@@ -14,10 +14,6 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
       <head>
         <link
           rel="stylesheet"
-          href="//cloud.typography.com/6794156/6837792/css/fonts.css"
-        />
-        <link
-          rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard-dynamic-subset.css"
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -60,12 +60,12 @@ export const CV: CVSection[] = [
               <ExternalLinkInline href="https://company.nexon.com">
                 넥슨코리아
               </ExternalLinkInline>{" "}
-              소프트웨어 엔지니어
+              엔지니어
             </>
           ),
           en: (
             <>
-              Software Engineer,{" "}
+              Engineer,{" "}
               <ExternalLinkInline href="https://company.nexon.com">
                 NEXON Korea
               </ExternalLinkInline>
@@ -87,37 +87,33 @@ export const CV: CVSection[] = [
                 <ExternalLinkInline href="https://www.nypc.co.kr/">
                   넥슨 청소년 프로그래밍 챌린지 (NYPC)
                 </ExternalLinkInline>{" "}
-                대회 시스템의 인프라 설계 총괄 및 웹 엔지니어링
+                공식 홈페이지 인프라/개발 총괄, 대회 시스템의 인프라 설계 총괄
+                및 웹 엔지니어링
               </>
             ),
             en: (
               <>
-                Overall infrastructure design and web engineering for{" "}
+                Leading infrastructure and development of the official website,
+                and overall infrastructure design and web engineering of the
+                contest system for{" "}
                 <ExternalLinkInline href="https://www.nypc.co.kr/">
                   NEXON Youth Programming Challenge (NYPC)
-                </ExternalLinkInline>{" "}
-                contest system
+                </ExternalLinkInline>
               </>
             ),
           },
           {
-            ko: (
-              <>
-                <ExternalLinkInline href="https://battle.nypc.co.kr/ko">
-                  NYPC 코드 배틀
-                </ExternalLinkInline>{" "}
-                신규 대회 기획 및 출제
-              </>
-            ),
+            ko: <>&lsquo;코드 배틀&rsquo; 형식의 신규 대회 기획 및 출제</>,
             en: (
               <>
-                Planning and setting problems for the new{" "}
-                <ExternalLinkInline href="https://battle.nypc.co.kr/ko">
-                  NYPC CODE BATTLE
-                </ExternalLinkInline>{" "}
-                contest
+                Planning and setting problems for a new &lsquo;Code
+                Battle&rsquo;-format contest
               </>
             ),
+          },
+          {
+            ko: "개인정보 보호 규정을 준수하는 시스템 설계 및 구축",
+            en: "Designed and built systems compliant with personal information protection regulations",
           },
         ],
       },
@@ -550,8 +546,8 @@ export const CV: CVSection[] = [
         },
         subitems: [
           {
-            ko: "백준 온라인 저지의 문제 데이터와 집단지성을 활용한 알고리즘 문제 데이터베이스 구축 및 동기 부여 시스템 설계",
-            en: "Built an algorithm problem database and motivation system using problem data from Baekjoon Online Judge and collective intelligence",
+            ko: "백준 온라인 저지 등 여러 온라인 저지의 문제 데이터와 집단지성을 활용한 알고리즘 문제 데이터베이스 구축 및 동기 부여 시스템 설계",
+            en: "Built an algorithm problem database and motivation system using problem data from multiple online judges, including Baekjoon Online Judge, and collective intelligence",
           },
           {
             ko: (
@@ -580,8 +576,8 @@ export const CV: CVSection[] = [
             ),
           },
           {
-            ko: "월간 활성 사용자 6만, 누적 가입자 20만",
-            en: "60K monthly active users, 200K total users",
+            ko: "월간 활성 사용자 6만, 누적 가입자 22만",
+            en: "60K monthly active users, 220K total users",
           },
         ],
       },
@@ -805,7 +801,68 @@ export const CV: CVSection[] = [
       },
     ],
   },
-  // -------- 6. Other Activities --------
+  // -------- 6. Media Appearances --------
+  {
+    title: {
+      ko: "출연",
+      en: "Media Appearances",
+    },
+    items: [
+      {
+        date: new Date("2026-09-28T12:20:00+09:00"),
+        iconSrc: "nexontag.svg",
+        bold: true,
+        title: {
+          ko: (
+            <>
+              <ExternalLinkInline href="https://www.youtube.com/watch?v=oPZxl4WrlbI">
+                NYPC가 AI 사용을 허가하게 된 이유는 무엇일까?
+              </ExternalLinkInline>
+            </>
+          ),
+          en: (
+            <>
+              <ExternalLinkInline href="https://www.youtube.com/watch?v=oPZxl4WrlbI">
+                Why Did NYPC Decide to Allow the Use of AI?
+              </ExternalLinkInline>
+            </>
+          ),
+        },
+        description: {
+          ko: (
+            <>
+              <ExternalLinkInline href="https://www.youtube.com/@NEXONTAG">
+                넥슨태그 NEXONTAG
+              </ExternalLinkInline>{" "}
+              YouTube (한국어)
+            </>
+          ),
+          en: (
+            <>
+              <ExternalLinkInline href="https://www.youtube.com/@NEXONTAG">
+                NEXONTAG
+              </ExternalLinkInline>{" "}
+              YouTube (Korean)
+            </>
+          ),
+        },
+      },
+      {
+        date: new Date("2004-06-14T19:25:00+09:00"),
+        iconSrc: "mbc.svg",
+        bold: true,
+        title: {
+          ko: <>전파견문록 제231회</>,
+          en: <>Jeonpa Gyeonmunrok, Episode 231</>,
+        },
+        description: {
+          ko: <>MBC (지상파방송, 한국어)</>,
+          en: <>MBC (Broadcast TV, Korean)</>,
+        },
+      },
+    ],
+  },
+  // -------- 7. Other Activities --------
   {
     title: {
       ko: "기타 활동",
@@ -815,7 +872,7 @@ export const CV: CVSection[] = [
       {
         date: [
           new Date("2025-06-01T00:00:00+09:00"),
-          new Date("2025-11-23T00:00:00+09:00"),
+          new Date("2026-11-14T00:00:00+09:00"),
         ],
         bold: true,
         title: {
@@ -829,7 +886,7 @@ export const CV: CVSection[] = [
           ),
           en: (
             <>
-              Technical Committee Member,{" "}
+              Technical Fellow,{" "}
               <ExternalLinkInline href="https://icpckorea.org/">
                 ICPC Korea Site
               </ExternalLinkInline>
@@ -838,8 +895,12 @@ export const CV: CVSection[] = [
         },
         subitems: [
           {
-            ko: "2025년 국내 예선 및 온사이트 리저널 인프라 담당",
-            en: "In charge of infrastructure for the 2025 national first round and the onsite regionals",
+            ko: "국내 예선 및 온사이트 리저널 인프라 담당",
+            en: "In charge of infrastructure for the national first rounds and the onsite regionals",
+          },
+          {
+            ko: "DOMjudge 기반 응시 환경 셋업과 튜닝, ICPC 국제 기준 클라이언트 환경 구축 및 이미징",
+            en: "Set up and tuned the DOMjudge-based contest environment, and built and imaged client environments to ICPC international standards",
           },
         ],
       },
